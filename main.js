@@ -52,7 +52,7 @@ module.exports.templateTags = [{
             displayName: 'Path to KeepassXC application',
             defaultValue: isMacOS ? '/Applications/' : isLinux ? _C.LINUX_PROXY : '',
             itemTypes: ['file'],
-            extensions: [].concat(isMacOS ? ['*.app'] : []).concat(isWindows ? ['*.exe'] : []),
+            extensions: [].concat(isMacOS ? ['app'] : []).concat(isWindows ? ['exe'] : []),
             help: () => {
                 if (isMacOS) {
                     return `Leave empty for default value of ${_C.DEFAULT_KEEPASSXC_MACOS}`
